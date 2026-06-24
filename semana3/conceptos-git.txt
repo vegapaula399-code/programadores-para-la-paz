@@ -1,0 +1,15 @@
+Repositorio:
+Un repositorio es el espacio donde se almacenan todos los archivos de un proyecto junto con su historial de cambios.  
+Permite organizar el trabajo y mantener un control de las versiones del proyecto.  
+Además, facilita trabajar en equipo sin perder información importante.
+
+Commit:
+Un commit es un registro o “fotografía” de los cambios realizados en un proyecto en un momento específico.  
+Cada commit guarda lo que se modificó y permite volver a versiones anteriores si es necesario.  
+Es fundamental para llevar un historial ordenado del desarrollo.
+
+Push:
+El push es la acción de enviar los cambios guardados en el computador o Codespaces hacia un repositorio en GitHub.  
+Permite sincronizar el trabajo local con la nube para que otros puedan verlo.  
+Es importante para compartir avances y trabajar colaborativamente.
+
