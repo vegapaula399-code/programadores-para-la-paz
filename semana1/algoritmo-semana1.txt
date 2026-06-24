@@ -1,0 +1,10 @@
+Algoritmo para compartir información confiable en internet:
+
+1. Identificar la información que se desea consultar o compartir.  
+2. Buscar la información en diferentes fuentes confiables.  
+3. Revisar la autoría del contenido y verificar que sea una fuente reconocida.  
+4. Analizar la fecha de publicación para confirmar que la información esté actualizada.  
+5. Comparar la información con al menos dos fuentes adicionales confiables.  
+6. Detectar posibles sesgos, exageraciones o falta de evidencia en el contenido.  
+7. Confirmar que la información sea coherente y esté respaldada por datos verificables.  
+8. Compartir únicamente cuando la información sea precisa, clara y confiable.
